@@ -7,8 +7,7 @@ title: Notes on MetaRoCE from First Principles
 > Donella Meadows
 
 In this post I want to work through MetaRoCE from first principles. MetaRoCE is the RDMA transport that Meta has
-specified for its AI fabrics. The post is for network engineers who want to see how such a transport behaves on the
-fabrics they design.
+specified for its AI fabrics.
 
 The post covers three things:
 
